@@ -31,18 +31,6 @@
                         </div>
                     @endif
                 </div>
-
-                @if ($product->video && $product->image)
-                    <div class="mt-4 grid grid-cols-4 gap-3">
-                        <button type="button" data-media-thumb="video" class="group relative aspect-video overflow-hidden rounded-sm border-2 border-tactical-accent bg-black">
-                            <img src="{{ asset($product->image) }}" alt="" class="h-full w-full object-cover opacity-50">
-                            <span class="absolute inset-0 flex items-center justify-center text-white"><i class="fa-solid fa-play"></i></span>
-                        </button>
-                        <button type="button" data-media-thumb="image" class="aspect-video overflow-hidden rounded-sm border-2 border-zinc-800 bg-black">
-                            <img src="{{ asset($product->image) }}" alt="" class="h-full w-full object-cover">
-                        </button>
-                    </div>
-                @endif
             </div>
 
             {{-- Información --}}
